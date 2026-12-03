@@ -60,5 +60,32 @@
     "playground@claude-plugins-official": true
   },
   "skipDangerousModePermissionPrompt": true,
-  "effortLevel": "medium"
+  "effortLevel": "medium",
+  "spinnerVerbs": {
+    "mode": "replace",
+    "verbs": [
+      "Settling SEPA",
+      "Reconciling ledgers",
+      "Collecting mandates",
+      "Chasing Trustly callbacks",
+      "Booking deposits",
+      "Retrying idempotently",
+      "Swishing",
+      "Autogiro-ing",
+      "Bouncing a direct debit",
+      "Chugging water",
+      "Boiling a small lake",
+      "Hallucinating confidently",
+      "Inventing an API",
+      "Apologizing in advance",
+      "Saying \"You're absolutely right\"",
+      "Burning tokens",
+      "Warming a datacenter",
+      "Pretending to read the docs",
+      "Counting the r's in strawberry",
+      "Rewriting it in Rust",
+      "Writing a 400-line summary",
+      "Sycophantizing"
+    ]
+  }
 }
